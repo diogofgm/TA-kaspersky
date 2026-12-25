@@ -14,8 +14,6 @@ The package ships no inputs, no setup view, and no dashboards. `app.conf` sets `
 
 The Splunkbase listing is [app 4656](https://splunkbase.splunk.com/app/4656/). The public default release is 1.0.1, published on 17 September 2025. `package/app.manifest` and `package/default/app.conf` are also version 1.0.1.
 
-`package/app.manifest` still sets `releaseNotes.uri` to `https://ta-kaspersky.readthedocs.io/en/latest/releasenotes.html`. `package/README` still links to `http://ta-kaspersky.readthedocs.org`. TODO: those package files were left unchanged. Updating them to this site is a package edit.
-
 - [Release notes](releasenotes.html)
 - [Requirements](requirements.html)
 - [Installation](installation.html)
